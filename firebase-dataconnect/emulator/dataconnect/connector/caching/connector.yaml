@@ -1,8 +1,0 @@
-connectorId: caching
-authMode: PUBLIC
-generate:
-  kotlinSdk:
-    outputDir: ../../.generated/caching
-    package: com.google.firebase.dataconnect.connectors.caching
-    clientCache:
-      maxAge: 1h
